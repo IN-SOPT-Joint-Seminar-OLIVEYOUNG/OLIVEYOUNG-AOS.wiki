@@ -1,17 +1,4 @@
 # Git Convention
-1. Commit
-[type] 한글로 한줄 설명
-
-|type|description|
-|---|---|
-|feat|프로세스 및 UI 구현|
-|mod|코드 수정|
-|refactor|리팩토링|
-|del|파일 및 코드 삭제|
-|add|파일 및 코드 추가|
-
-2. Branch
-
 ## 목차
 
 * [1. Git](#1-git)
