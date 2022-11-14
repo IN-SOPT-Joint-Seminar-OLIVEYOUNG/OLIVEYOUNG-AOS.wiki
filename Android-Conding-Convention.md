@@ -132,8 +132,6 @@ bg_main.xml
 rectangle_yellow_radius_20.xml
 ```
 
-
-
 <br>
 
 ### 2.4. Menu
@@ -154,6 +152,9 @@ Color의 이름은 Camel Case를 이용해 작성하되, [사이트](https://chi
 <color name="black">#FF000000</color>
 <color name="white">#FFFFFFFF</color>
 <color name="cornflowerBlue">#6195ED</color>
+<color name="gray_100">#F6F6F6</color>
+<color name="gray_150">#EBEBEB</color>
+<color name="gray_200">#DCDCDC</color>
 ```
 
 <br>
@@ -161,7 +162,6 @@ Color의 이름은 Camel Case를 이용해 작성하되, [사이트](https://chi
 ### 2.6. String
 
 String 작성 시 주석을 통해 String이 사용되는 곳을 명시한다.
-
 
 
 #### 2.6.1. Prefix
@@ -189,7 +189,6 @@ String 작성 시 주석을 통해 String이 사용되는 곳을 명시한다.
 <br>
 
 
-
 ### 2.7. Style
 
 View의 Pascal Case와 Style에 대한 설명을 조합하여 Style 명을 지정한다.
@@ -205,7 +204,7 @@ View의 Pascal Case와 Style에 대한 설명을 조합하여 Style 명을 지�
 <style name="Dialog.FolderAdd.Style"/>
 
 <-- Global -->
-<style name="HFM.Dialog.Style"/>
+<style name="OliveYoung.Dialog.Style"/>
 ```
 
 <br>
@@ -260,7 +259,7 @@ updateContacts
 
 ### 3.3. Variable
 
-변수 이름 또한 마찬가지로 lowerCamelCase로 작성한다.
+변수 이름 또한 마찬가지로 lowerCamelCase로 작성하되, Boolean 타입의 변수를 제외하고 명사만을 사용한다.
 
 #### 3.3.1. 예시
 
